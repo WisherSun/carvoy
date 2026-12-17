@@ -1,0 +1,77 @@
+import forms from '@tailwindcss/forms'
+
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  theme: {
+    extend: {
+      colors: {
+        'signal-orange': '#FF5A1F',
+        'on-signal-orange': '#0F1C2E',
+        'ink-navy': '#0F1C2E',
+        'on-ink-navy': '#FFFFFF',
+        'navy-surface': '#243144',
+        'on-navy-surface': '#EBF1FF',
+        'navy-muted': '#9FACC3',
+        surface: '#FFFFFF',
+        'on-surface': '#0F1C2E',
+        'surface-alt': '#F1F4F8',
+        'on-surface-alt': '#0F1C2E',
+        'on-surface-variant': '#3B475B',
+        outline: '#8591A8',
+        'outline-variant': '#E0E3E7',
+        'orange-tint': '#FFEDE8',
+        'on-orange-tint': '#5E1700',
+        error: '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        sm: '6px',
+        DEFAULT: '14px',
+        md: '14px',
+        lg: '14px',
+        xl: '20px',
+        full: '9999px',
+      },
+      spacing: {
+        xs: '4px',
+        sm: '8px',
+        md: '16px',
+        lg: '24px',
+        xl: '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        section: '96px',
+      },
+      fontFamily: {
+        display: ['"Manrope"', 'sans-serif'],
+        headline: ['"Manrope"', 'sans-serif'],
+        title: ['"Manrope"', 'sans-serif'],
+        body: ['"Manrope"', 'sans-serif'],
+        label: ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '800' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+  plugins: [forms],
+}

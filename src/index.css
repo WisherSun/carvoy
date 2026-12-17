@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.carvoy-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .accordion-chevron {
+  transform: rotate(180deg);
+  color: #ff5a1f;
+}
+
+.hero-scrim {
+  background: linear-gradient(90deg, rgba(15, 28, 46, 0.94) 0%, rgba(15, 28, 46, 0.82) 45%, rgba(15, 28, 46, 0.25) 100%);
+}
+.mosaic-scrim {
+  background: linear-gradient(180deg, rgba(15, 28, 46, 0) 35%, rgba(15, 28, 46, 0.88) 100%);
+}
+.cta-scrim {
+  background: linear-gradient(90deg, rgba(15, 28, 46, 0.92) 0%, rgba(15, 28, 46, 0.78) 55%, rgba(15, 28, 46, 0.65) 100%);
+}
